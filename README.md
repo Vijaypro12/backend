@@ -4,7 +4,7 @@ An AI-powered prompt optimization and scoring platform built with **Python, Fast
 
 ## 🚀 Live Application
 
-- **Frontend:** https://promptstudio-tawny.vercel.app/
+- **Frontend:** https://promptstudio-tawny.vercel.app/optimizer
 - **Backend API:** https://promptstudio-backend.onrender.com
 - **API Documentation:** https://promptstudio-backend.onrender.com/docs
 
